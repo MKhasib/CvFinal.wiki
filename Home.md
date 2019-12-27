@@ -5,4 +5,6 @@
 
 ## The second section is the about , when About nav is pressed it will navigate to it
 ![About me](https://imgbbb.com/images/2019/12/27/2d7bd9d9ff5b27b5b.png)
+## The third section is the about , when About nav is pressed it will navigate to it
+![My Skills Section](https://imgbbb.com/images/2019/12/27/3bef01e513f85a615.png)
 ## The CV is constructed by learning using the help of a udemy course
