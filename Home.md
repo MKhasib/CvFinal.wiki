@@ -10,3 +10,4 @@
 ## The last section is the contact me , when About nav is pressed it will navigate to it
 ![Contact Me](https://imgbbb.com/images/2019/12/27/404bcc5b52da014e1.png)
 ## The CV is constructed by learning using the help of a udemy course
+### Thanks for reading
